@@ -1,0 +1,19 @@
+# parcel
+- Dev build
+- Local server
+- HMR --> Hot module replacement (mean auto refresh the broswer when we save the files)
+- File watching algorithm (written in c++)
+- Caching - Faster build 
+- Image optimization
+- Micification
+- Bundling
+- Compress 
+- Consistent hashing
+- Code splitting 
+- Differential bunddling (Your app will be opened in different browesers or older browser. It gives the   support of older browser)
+- Diagnostic
+- Good error handling 
+- Https (provides server)
+- parcel documentation(parcel.org)
+- Tree shaking(suppose we have 100 fun in our code and we are using 5 fun parcel will remove other code itself. The code we are not using parcel will compress it.)
+- Different dev and production bundeles
